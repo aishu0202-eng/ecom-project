@@ -30,7 +30,7 @@ Spring Boot – Framework for building Java-based applications.
 
 Spring Security – Handles authentication and CSRF protection.
 
-Java Persistence API (JPA) – Used for object-relational mapping (you may choose to integrate a database here, such as MySQL or PostgreSQL).
+Java Persistence API (JPA) – Used for object-relational mapping.
 
 Postman or cURL – For API testing and interaction.
 
