@@ -1,0 +1,49 @@
+E-Commerce API
+
+>> Overview
+
+This project is a Spring Boot-based REST API designed for managing products in an e-commerce application. The API supports CRUD (Create, Read, Update, Delete) operations for product management.
+
+This project is ideal for building a back-end solution for e-commerce platforms, providing endpoints to handle products and their details.
+
+>> Key Features
+
+CRUD Operations for products:
+
+Create a product.
+
+Retrieve a list of products or a single product by ID.
+
+Update product details.
+
+Delete products from the system.
+
+CSRF Protection enabled to secure data transactions.
+
+Cross-Origin Resource Sharing (CORS) configured to enable integration with front-end applications.
+
+RESTful API that can be integrated with any front-end or mobile applications.
+
+>> Technologies Used
+
+Spring Boot – Framework for building Java-based applications.
+
+Spring Security – Handles authentication and CSRF protection.
+
+Java Persistence API (JPA) – Used for object-relational mapping (you may choose to integrate a database here, such as MySQL or PostgreSQL).
+
+Postman or cURL – For API testing and interaction.
+
+>> Endpoints
+
+GET /products: Fetch all products.
+
+GET /product/{id}: Fetch a product by ID.
+
+POST /products: Add a new product.
+
+PUT /product/{id}: Update an existing product.
+
+DELETE /product/{id}: Delete a product by ID.
+
+GET /csrf-token: Fetch the CSRF token for securing transactions.
